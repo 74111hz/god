@@ -1,0 +1,6 @@
+use ring::rand::SystemRandom;
+use ring::signature::{Ed25519, KeyPair};
+
+pub struct QuantumCrypto {
+    key_pair: KeyPair,
+}
