@@ -1,0 +1,5 @@
+impl QuantumCrypto {
+    pub fn new() -> Result<Self, ring::error::Unspecified> {
+        let key_pair = KeyPair::generate_pkcs8(&mut SystemRandom::new())?;
+        Ok(QuantumCrypto { key_pair })
+    }
